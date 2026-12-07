@@ -1,28 +1,28 @@
 [
   {
-    "Date": "1151203",
+    "Date": "1151207",
     "Code": "0050",
     "Name": "元大台灣50",
-    "TradeVolume": "94145212",
-    "TradeValue": "9289965061",
-    "OpeningPrice": "97.10",
-    "HighestPrice": "99.40",
-    "LowestPrice": "97.00",
-    "ClosingPrice": "99.20",
-    "Change": "1.9000",
-    "Transaction": "82096"
+    "TradeVolume": "218059945",
+    "TradeValue": "20175320444",
+    "OpeningPrice": "94.10",
+    "HighestPrice": "94.15",
+    "LowestPrice": "91.65",
+    "ClosingPrice": "91.65",
+    "Change": "-4.7500",
+    "Transaction": "318875"
   },
   {
-    "Date": "1151203",
+    "Date": "1151207",
     "Code": "2330",
     "Name": "台積電",
-    "TradeVolume": "25137280",
-    "TradeValue": "58085426165",
-    "OpeningPrice": "2300.00",
-    "HighestPrice": "2330.00",
-    "LowestPrice": "2280.00",
-    "ClosingPrice": "2315.00",
-    "Change": "5.0000",
-    "Transaction": "62542"
+    "TradeVolume": "34631897",
+    "TradeValue": "75308842550",
+    "OpeningPrice": "2215.00",
+    "HighestPrice": "2235.00",
+    "LowestPrice": "2140.00",
+    "ClosingPrice": "2140.00",
+    "Change": "-120.0000",
+    "Transaction": "243917"
   }
 ]
